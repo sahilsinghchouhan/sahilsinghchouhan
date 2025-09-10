@@ -1,11 +1,11 @@
 # Hi there 👋 I'm Sahil Singh Chouhan  
 
-🚀 **Aspiring Full-Stack Developer | React & MERN Enthusiast | MBA in Marketing & Finance**  
+🚀 **Aspiring Full-Stack Developer | React & MERN Enthusiast **  
 
 ---
 
-## 👨‍💻 About Me  
-- 🎓 Completed **MBA in Marketing & Finance**  
+## 👨‍💻 About Me   
+- 🎓 Pursuing Electronics and Communication Engineering From IIIT Una(h.p) 
 - 💻 Passionate about **Full-Stack Web Development** (MERN stack)  
 - 🌱 Currently learning **Data Structures & Algorithms (DSA)** to strengthen problem-solving  
 - 🛠️ Interested in **building scalable web apps** and exploring **AI-powered solutions**  
@@ -40,8 +40,8 @@
 
 ## 🤝 Connect with Me  
 
-- 📧 Email: **sahilsinghchouhan13@gmail.com**  
-- 💼 [LinkedIn](https://www.linkedin.com/in/sahil-singh-chouhan)  
+- 📧 Email: **chouhansahil783@gmail.com**  
+- 💼 [LinkedIn](https://www.linkedin.com/in/sahil-chouhan-547131257/)  
 - 📝 [Portfolio Website](#) _(Coming Soon)_  
 
 ---
